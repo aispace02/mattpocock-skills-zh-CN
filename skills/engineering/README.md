@@ -11,9 +11,10 @@
 - **[triage](./triage/SKILL.md)** - 通过 triage roles state machine 推进 issues。
 - **[improve-codebase-architecture](./improve-codebase-architecture/SKILL.md)** - 扫描 codebase 中的 deepening opportunities，生成可视化 HTML report，然后围绕你选中的候选项继续 grilling。
 - **[setup-matt-pocock-skills](./setup-matt-pocock-skills/SKILL.md)** - 为 engineering skills 配置本仓库需要的 issue tracker、triage labels 与 domain docs 布局。每个 repo 运行一次。
-- **[to-issues](./to-issues/SKILL.md)** - 用 vertical slices 把计划、spec 或 PRD 拆成可独立领取的 issue tracker issues。
-- **[to-prd](./to-prd/SKILL.md)** - 把当前对话整理成 PRD 并发布到 issue tracker。
-- **[implement](./implement/SKILL.md)** - 基于 PRD 或 issue 集合实现一段工作。
+- **[to-spec](./to-spec/SKILL.md)** - 把当前对话整理成 spec 并发布到 issue tracker。不做访谈，只综合已经讨论过的内容。
+- **[to-tickets](./to-tickets/SKILL.md)** - 把计划、spec 或对话拆成一组 tracer-bullet tickets，每个声明自己的 blocking edges——本地用文本文件，真实 tracker 用原生 blocking 链接。
+- **[implement](./implement/SKILL.md)** - 基于 spec 或一组 tickets 实现一段工作，在 pre-agreed seams 上驱动 `/tdd`，提交前用 `/code-review` 收尾。
+- **[wayfinder](./wayfinder/SKILL.md)** - 把单个 agent session 装不下的大块工作规划成 issue tracker 上的调查 tickets 共享 map，一次解决一个，直到通往目标的路径清晰。
 
 ## Model-invoked
 

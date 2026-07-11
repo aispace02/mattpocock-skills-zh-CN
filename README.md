@@ -20,6 +20,7 @@
 
 ### 发布记录
 
+- 2026-07-11：同步上游 `mattpocock/skills@391a270`。将规划类 skills 重构为 `/to-spec` + `/to-tickets`（替代 `to-prd` + `to-issues`）；`wayfinder` 从 in-progress 毕业到 engineering；新增 in-progress `setup-ts-deep-modules`；更新 `prototype`、`implement`、`setup-matt-pocock-skills`、`grilling`、`handoff`、`writing-great-skills`（含 GLOSSARY）等内容。
 - 2026-07-04：同步上游 `mattpocock/skills@272f99b`，本地提交 `042407b`。新增 human-facing skill docs，推广 `code-review`，新增 `research`，更新 `ask-matt` flow map、`tdd` seam 规则、`grilling` confirmation gate，并将 in-progress `decision-mapping` 刷新为 `wayfinder`。
 - 2026-06-29：同步上游 `mattpocock/skills@5d78bd0`，本地提交 `79f92ff`。新增 `ask-matt`、`codebase-design`、`domain-modeling`、`diagnosing-bugs`、`grilling`、`writing-great-skills` 等内容，移除公开的 `caveman`、`zoom-out`、`write-a-skill`，并按 User-invoked / Model-invoked 刷新索引。
 - 2026-06-16：同步上游 `mattpocock/skills@694fa30`，本地提交 `6b594d2`。将 `teach` 从 in-progress 提升到 productivity，并更新 teaching workspace 指南：`lessons/`、`reference/`、storage strength、primary source、follow-up questions 和 quiz 答案长度约束。
@@ -32,7 +33,7 @@
 
 ### 最新 main 验证
 
-针对 `mattpocock/skills@272f99b` 的同步结果：
+针对 `mattpocock/skills@391a270` 的同步结果：
 
 - [x] `node scripts/check-translation.mjs` 通过。
 - [x] 公开 skill 索引一致：`engineering/`、`productivity/`、`misc/` 已同步到顶层 README 和 `.claude-plugin/plugin.json`；`personal/`、`in-progress/`、`deprecated/` 未进入 plugin 或顶层公开索引。
@@ -183,7 +184,7 @@ AI 时代也是一样。你和 agent 之间存在沟通缺口。修复方式是�
 
 这些 skills 的每一层都内置了这种思路：
 
-- [`/to-prd`](./skills/engineering/to-prd/SKILL.md) 会在创建 PRD 前追问你要触碰哪些 modules
+- [`/to-spec`](./skills/engineering/to-spec/SKILL.md) 会在创建 spec 前追问你要触碰哪些 modules
 
 更重要的是，[`/improve-codebase-architecture`](./skills/engineering/improve-codebase-architecture/SKILL.md) 能帮助你拯救已经变成 ball of mud 的 codebase。我建议每隔几天就在你的 codebase 上跑一次。
 
@@ -206,9 +207,10 @@ AI 时代也是一样。你和 agent 之间存在沟通缺口。修复方式是�
 - **[triage](./skills/engineering/triage/SKILL.md)** - 通过 triage roles state machine 推进 issues。
 - **[improve-codebase-architecture](./skills/engineering/improve-codebase-architecture/SKILL.md)** - 扫描 codebase 中的 deepening opportunities，生成可视化 HTML report，然后围绕你选中的候选项继续 grilling。
 - **[setup-matt-pocock-skills](./skills/engineering/setup-matt-pocock-skills/SKILL.md)** - 配置 issue tracker、triage labels 和 domain docs 布局。每个 repo 运行一次。
-- **[to-issues](./skills/engineering/to-issues/SKILL.md)** - 用 vertical slices 把计划、spec 或 PRD 拆成可独立领取的 issue tracker issues。
-- **[to-prd](./skills/engineering/to-prd/SKILL.md)** - 把当前对话整理成 PRD 并发布到 issue tracker。不做访谈，只综合已经讨论过的内容。
-- **[implement](./skills/engineering/implement/SKILL.md)** - 基于 PRD 或 issue 集合实现一段工作。
+- **[to-spec](./skills/engineering/to-spec/SKILL.md)** - 把当前对话整理成 spec 并发布到 issue tracker。不做访谈，只综合已经讨论过的内容。
+- **[to-tickets](./skills/engineering/to-tickets/SKILL.md)** - 把计划、spec 或对话拆成一组 tracer-bullet tickets，每个声明自己的 blocking edges——本地用文本文件，真实 tracker 用原生 blocking 链接。
+- **[implement](./skills/engineering/implement/SKILL.md)** - 基于 spec 或一组 tickets 实现一段工作，在 pre-agreed seams 上驱动 `/tdd`，提交前用 `/code-review` 收尾。
+- **[wayfinder](./skills/engineering/wayfinder/SKILL.md)** - 把单个 agent session 装不下的大块工作规划成 issue tracker 上的调查 tickets 共享 map，一次解决一个，直到通往目标的路径清晰。
 
 **Model-invoked**
 
